@@ -12,7 +12,7 @@
 #include <string.h>
 #include <ctype.h>
 #include <limits.h>
-#pragma comment(lib, "ws2_32.lib")
+#pragma comment(lib, "ws2_32.lib") // testing some comments
 
 /* Win32 compatibility helpers for the original POSIX simulation. */
 typedef CRITICAL_SECTION pthread_mutex_t;
